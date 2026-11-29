@@ -315,6 +315,32 @@ function paintLogin() {
   document.documentElement.lang = lang
 }
 
+function scrubPreviousClient() {
+  const blob = [
+    settings.whatsapp, settings.phone_main, settings.email, settings.instagram,
+    settings.facebook, settings.address_en, settings.address_hi,
+    settings.directions_en, settings.directions_hi,
+  ].join(" ").toLowerCase()
+  if (!/8081817807|sparklemakeover|spar\.klemakeover|101835146093091|hanuman|chabutara|rajendra nagar|राजेन्द्र नगर|हनुमान/.test(blob)) return
+  Object.assign(settings, {
+    whatsapp: "917355718075",
+    phone_main: "7355718075",
+    phone_booking: "7355718075",
+    phone_extra: "7355718075",
+    email: "neelamkishor101@gmail.com",
+    facebook: "https://facebook.com/1063930710138838",
+    instagram: "https://www.instagram.com/tanishqmakeoverorai/",
+    hours_hi: "सोम–शनि सुबह 8 – रात 8 · रविवार सुबह 9 – शाम 6",
+    hours_en: "Mon–Sat 8 AM – 8 PM · Sunday 9 AM – 6 PM",
+    address_hi: "राधा पैलेस के सामने, जिला परिषद रोड, ऑफिसर्स कॉलोनी, ओराई, उत्तर प्रदेश 285001",
+    address_en: "Opposite Radha Palace, Zilla Parishad Road, Officers Colony, Orai, Uttar Pradesh 285001",
+    directions_hi: "जिला परिषद रोड पर राधा पैलेस के सामने, बाइक एजेंसी के पास। गली के अंदर है। रास्ता न मिले तो कॉल या WhatsApp करें, हम लाइव लोकेशन भेज देंगे।",
+    directions_en: "Opposite Radha Palace on Zilla Parishad Road, near the bike agency. It is inside the lane. If you cannot find it, call or WhatsApp and we will send a live location.",
+    map_lat: 25.996973,
+    map_lng: 79.452809,
+  })
+}
+
 async function loadCore() {
   const [serviceRes, slotRes, settingRes, lehengaRes, reqRes] = await Promise.all([
     db.from("services").select("*").eq("category", "bridal").order("sort_order"),
@@ -326,6 +352,7 @@ async function loadCore() {
   services = serviceRes.data || []
   slots = slotRes.data || []
   settings = settingRes.data?.[0] || {}
+  scrubPreviousClient()
   lehengas = lehengaRes.data || []
   lehRequests = reqRes.data || []
   await loadMonth()

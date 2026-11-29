@@ -1,19 +1,19 @@
 const FALLBACK_SETTINGS = {
-  whatsapp: "918081817807",
-  phone_main: "8081817807",
-  phone_booking: "8081817807",
-  phone_extra: "8081817807",
-  email: "sparklemakeover21@gmail.com",
-  facebook: "https://facebook.com/101835146093091",
-  instagram: "https://www.instagram.com/spar.klemakeover/",
-  hours_hi: "सुबह 11 – रात 8 · सभी दिन",
-  hours_en: "11 AM – 8 PM · All days",
-  address_hi: "हनुमान चबूतरा के पास, राजेन्द्र नगर, ओराई, उत्तर प्रदेश 285001",
-  address_en: "Near Hanuman Chabutara, Rajendra Nagar, Orai, Uttar Pradesh 285001",
-  directions_hi: "",
-  directions_en: "",
-  map_lat: 25.990364,
-  map_lng: 79.465031,
+  whatsapp: "917355718075",
+  phone_main: "7355718075",
+  phone_booking: "7355718075",
+  phone_extra: "7355718075",
+  email: "neelamkishor101@gmail.com",
+  facebook: "https://facebook.com/1063930710138838",
+  instagram: "https://www.instagram.com/tanishqmakeoverorai/",
+  hours_hi: "सोम–शनि सुबह 8 – रात 8 · रविवार सुबह 9 – शाम 6",
+  hours_en: "Mon–Sat 8 AM – 8 PM · Sunday 9 AM – 6 PM",
+  address_hi: "राधा पैलेस के सामने, जिला परिषद रोड, ऑफिसर्स कॉलोनी, ओराई, उत्तर प्रदेश 285001",
+  address_en: "Opposite Radha Palace, Zilla Parishad Road, Officers Colony, Orai, Uttar Pradesh 285001",
+  directions_hi: "जिला परिषद रोड पर राधा पैलेस के सामने, बाइक एजेंसी के पास। गली के अंदर है। रास्ता न मिले तो कॉल या WhatsApp करें, हम लाइव लोकेशन भेज देंगे।",
+  directions_en: "Opposite Radha Palace on Zilla Parishad Road, near the bike agency. It is inside the lane. If you cannot find it, call or WhatsApp and we will send a live location.",
+  map_lat: 25.996973,
+  map_lng: 79.452809,
 }
 
 const LOOK_IMAGES = [
@@ -60,7 +60,7 @@ const FALLBACK_PACKAGES = [
   id, category: "bridal", group_key: "bridal", name_hi, name_en, note_hi, note_en, price_inr, sort_order, active: true, ref_video_url: "",
 }))
 
-const REEL_URL = "https://www.instagram.com/reel/DdlPSdwzWzT/"
+const REEL_URL = "https://www.instagram.com/tanishqmakeoverorai/"
 
 const WHO = [
   { id: "self", hi: "स्वयं के लिए", en: "For myself" },
@@ -275,10 +275,10 @@ function fillIcons(root = document) {
 }
 
 function waDigits() {
-  return String(state.settings.whatsapp || "918081817807").replace(/\D/g, "")
+  return String(state.settings.whatsapp || "917355718075").replace(/\D/g, "")
 }
 function localPhone() {
-  return String(state.settings.phone_main || "8081817807").replace(/\D/g, "").replace(/^91/, "")
+  return String(state.settings.phone_main || "7355718075").replace(/\D/g, "").replace(/^91/, "")
 }
 function waHello() {
   const text = lang() === "hi"
@@ -308,7 +308,7 @@ function mountChrome() {
         <span class="script">Visit us</span>
         <h2 id="visit-title"><span class="t-hi">पार्लर तक कैसे पहुँचें</span><span class="t-en">How to reach the parlour</span></h2>
         <span class="ornament"><i></i></span>
-        <p><span class="t-hi">पार्लर राजेन्द्र नगर की गली के अंदर है — मैप का पिन सीधे Tanishq पर लगा है।</span><span class="t-en">The parlour is inside a Rajendra Nagar lane — the map pin sits right on Tanishq.</span></p>
+        <p><span class="t-hi">पार्लर राधा पैलेस के सामने, जिला परिषद रोड पर है — मैप का पिन सीधे Tanishq पर लगा है।</span><span class="t-en">The parlour is opposite Radha Palace on Zilla Parishad Road — the map pin sits right on Tanishq.</span></p>
       </div>
       <div class="visit-grid">
         <div class="map-wrap reveal">
@@ -320,9 +320,9 @@ function mountChrome() {
             <p class="addr"><span class="t-hi" data-s="addr-hi"></span><span class="t-en" data-s="addr-en"></span></p>
           </div>
           <ol class="route">
-            <li><b>1</b><span><strong class="t-hi">हनुमान चबूतरा, ओराई पहुँचें</strong><strong class="t-en">Reach Hanuman Chabutara, Orai</strong><span class="t-hi">ऑटो/रिक्शा वाले को यही नाम बताएँ।</span><span class="t-en">Tell the auto driver this landmark.</span></span></li>
-            <li><b>2</b><span><strong class="t-hi">गोस्वामी मंदिर वाली गली पकड़ें</strong><strong class="t-en">Take the lane towards Goshwami Mandir</strong><span class="t-hi">चबूतरा से Old Bypass Road की तरफ़ से उत्तर-पश्चिम, गोस्वामी मंदिर की दिशा में चलें।</span><span class="t-en">From the Chabutra, walk north-west towards Goshwami Mandir.</span></span></li>
-            <li><b>✦</b><span><strong>Tanishq Makeover</strong><span class="t-hi">लगभग 100 मीटर पर, गोस्वामी मंदिर से पहले। रास्ता न मिले तो कॉल करें — हम लाइव लोकेशन भेज देंगे।</span><span class="t-en">About 100 m in, before Goshwami Mandir. Lost? Call us — we will send a live location.</span></span></li>
+            <li><b>1</b><span><strong class="t-hi">जिला परिषद रोड, राधा पैलेस</strong><strong class="t-en">Zilla Parishad Road, Radha Palace</strong><span class="t-hi">ऑटो वाले को राधा पैलेस बताएँ।</span><span class="t-en">Tell the auto driver Radha Palace.</span></span></li>
+            <li><b>2</b><span><strong class="t-hi">राधा पैलेस के सामने की गली</strong><strong class="t-en">The lane opposite Radha Palace</strong><span class="t-hi">बाइक एजेंसी के पास, गली के अंदर।</span><span class="t-en">Near the bike agency, inside the lane.</span></span></li>
+            <li><b>✦</b><span><strong>Tanishq Makeover</strong><span class="t-hi">राधा पैलेस के सामने। रास्ता न मिले तो कॉल करें — हम लाइव लोकेशन भेज देंगे।</span><span class="t-en">Opposite Radha Palace. Lost? Call us — we will send a live location.</span></span></li>
           </ol>
           <p class="route-note" data-s="route-note" hidden><span class="t-hi" data-s="dir-hi"></span><span class="t-en" data-s="dir-en"></span></p>
           <div class="btn-row">
@@ -339,7 +339,7 @@ function mountChrome() {
     </section>
     <footer class="footer">
       <div class="footer-inner">
-        <a class="foot-logo" href="index.html"><img src="assets/logo-full.jpg?v=20261129a" alt="Tanishq Makeover" width="240" height="240" loading="lazy" /></a>
+        <a class="foot-logo" href="index.html"><img src="assets/logo-full.jpg?v=20261129b" alt="Tanishq Makeover" width="240" height="240" loading="lazy" /></a>
         <nav class="foot-links" aria-label="Footer">
           <a href="packages.html"><span class="t-hi">ब्राइडल पैकेज</span><span class="t-en">Bridal packages</span></a>
           <a href="lehenga.html"><span class="t-hi">लहंगा</span><span class="t-en">Lehenga</span></a>
@@ -357,7 +357,7 @@ function mountChrome() {
     </footer>
     <div class="fab">
       <a class="fab-wa" data-s="wa" target="_blank" rel="noopener" aria-label="WhatsApp"><span class="ico" data-icon="wa"></span><span class="tip t-hi">WhatsApp पर बात करें</span><span class="tip t-en">Chat on WhatsApp</span></a>
-      <a class="fab-ig" data-s="ig" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico" data-icon="ig"></span><span class="tip">@spar.klemakeover</span></a>
+      <a class="fab-ig" data-s="ig" target="_blank" rel="noopener" aria-label="Instagram"><span class="ico" data-icon="ig"></span><span class="tip">@tanishqmakeoverorai</span></a>
     </div>
     <nav class="dock" aria-label="Quick contact">
       <a class="d-call" data-s="tel"><span class="ico" data-icon="call"></span><span class="t-hi">कॉल</span><span class="t-en">Call</span></a>
@@ -391,8 +391,8 @@ function paintContact() {
   set("dir-en", (node) => { node.textContent = s.directions_en || s.directions_hi || "" })
   set("route-note", (node) => { node.hidden = !(s.directions_hi || s.directions_en) })
   const coords = pinCoords()
-  const place = encodeURIComponent("Tanishq Makeover, Orai")
-  set("dir", (node) => { node.href = `https://www.google.com/maps/dir/?api=1&destination=${place}&travelmode=driving` })
+  const place = encodeURIComponent("Tanishq Makeover Makeup Studio, opposite Radha Palace, Orai")
+  set("dir", (node) => { node.href = `https://www.google.com/maps/dir/?api=1&destination=${coords}&travelmode=driving` })
   const frame = $("[data-map]")
   if (frame && mapSrc !== coords) {
     mapSrc = coords
@@ -1089,7 +1089,7 @@ function whatsAppUrl(kind) {
   }
   if (note) lines.push(lang() === "hi" ? `टिप्पणी: ${note}` : `Note: ${note}`)
   lines.push("", lang() === "hi" ? "कृपया पुष्टि करें। तिथि पुष्टि के बाद ही निश्चित होगी।" : "Please confirm. The date is fixed only after your confirmation.")
-  const number = String(state.settings.whatsapp || "918081817807").replace(/\D/g, "")
+  const number = String(state.settings.whatsapp || "917355718075").replace(/\D/g, "")
   return `https://wa.me/${number}?text=${encodeURIComponent(lines.join("\n"))}`
 }
 
@@ -1211,6 +1211,40 @@ async function refreshLehenga() {
   }
 }
 
+function dropPreviousClient() {
+  const blob = [
+    state.settings.whatsapp,
+    state.settings.phone_main,
+    state.settings.email,
+    state.settings.instagram,
+    state.settings.facebook,
+    state.settings.address_en,
+    state.settings.address_hi,
+    state.settings.directions_en,
+    state.settings.directions_hi,
+  ].join(" ").toLowerCase()
+  const previous = /8081817807|sparklemakeover|spar\.klemakeover|101835146093091|hanuman|chabutara|rajendra nagar|राजेन्द्र नगर|हनुमान/
+  if (!previous.test(blob)) return
+  state.settings = {
+    ...state.settings,
+    whatsapp: FALLBACK_SETTINGS.whatsapp,
+    phone_main: FALLBACK_SETTINGS.phone_main,
+    phone_booking: FALLBACK_SETTINGS.phone_booking,
+    phone_extra: FALLBACK_SETTINGS.phone_extra,
+    email: FALLBACK_SETTINGS.email,
+    facebook: FALLBACK_SETTINGS.facebook,
+    instagram: FALLBACK_SETTINGS.instagram,
+    hours_hi: FALLBACK_SETTINGS.hours_hi,
+    hours_en: FALLBACK_SETTINGS.hours_en,
+    address_hi: FALLBACK_SETTINGS.address_hi,
+    address_en: FALLBACK_SETTINGS.address_en,
+    directions_hi: FALLBACK_SETTINGS.directions_hi,
+    directions_en: FALLBACK_SETTINGS.directions_en,
+    map_lat: FALLBACK_SETTINGS.map_lat,
+    map_lng: FALLBACK_SETTINGS.map_lng,
+  }
+}
+
 async function loadStudio() {
   if (!db) {
     renderAll()
@@ -1224,6 +1258,7 @@ async function loadStudio() {
   if (services.data?.length) state.packages = services.data
   if (slots.data?.length) state.slots = slots.data
   if (settings.data?.[0]) state.settings = { ...state.settings, ...settings.data[0] }
+  dropPreviousClient()
   applyBookParams()
   renderAll()
   refreshOccupied()
