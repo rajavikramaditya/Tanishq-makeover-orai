@@ -264,7 +264,7 @@ function applyLang(next) {
   document.documentElement.lang = next
   const label = $("[data-lang-label]")
   if (label) label.textContent = next === "hi" ? "EN" : "HI"
-  try { localStorage.setItem("sparkle-lang", next) } catch { /* ignore */ }
+  try { localStorage.setItem("tanishq-lang", next) } catch { /* ignore */ }
   renderAll()
 }
 
@@ -282,14 +282,14 @@ function localPhone() {
 }
 function waHello() {
   const text = lang() === "hi"
-    ? "नमस्ते, Sparkle Makeover। मुझे ब्राइडल पैकेज / लहंगा के बारे में जानकारी चाहिए।"
-    : "Hello Sparkle Makeover. I would like to know about a bridal package / lehenga."
+    ? "नमस्ते, Tanishq Makeover। मुझे ब्राइडल पैकेज / लहंगा के बारे में जानकारी चाहिए।"
+    : "Hello Tanishq Makeover. I would like to know about a bridal package / lehenga."
   return `https://wa.me/${waDigits()}?text=${encodeURIComponent(text)}`
 }
 function waRoute() {
   const text = lang() === "hi"
-    ? "नमस्ते, Sparkle Makeover। कृपया पार्लर की लाइव लोकेशन भेज दें।"
-    : "Hello Sparkle Makeover. Please send the parlour’s live location."
+    ? "नमस्ते, Tanishq Makeover। कृपया पार्लर की लाइव लोकेशन भेज दें।"
+    : "Hello Tanishq Makeover. Please send the parlour’s live location."
   return `https://wa.me/${waDigits()}?text=${encodeURIComponent(text)}`
 }
 function pinCoords() {
@@ -308,21 +308,21 @@ function mountChrome() {
         <span class="script">Visit us</span>
         <h2 id="visit-title"><span class="t-hi">पार्लर तक कैसे पहुँचें</span><span class="t-en">How to reach the parlour</span></h2>
         <span class="ornament"><i></i></span>
-        <p><span class="t-hi">पार्लर राजेन्द्र नगर की गली के अंदर है — मैप का पिन सीधे Sparkle पर लगा है।</span><span class="t-en">The parlour is inside a Rajendra Nagar lane — the map pin sits right on Sparkle.</span></p>
+        <p><span class="t-hi">पार्लर राजेन्द्र नगर की गली के अंदर है — मैप का पिन सीधे Tanishq पर लगा है।</span><span class="t-en">The parlour is inside a Rajendra Nagar lane — the map pin sits right on Tanishq.</span></p>
       </div>
       <div class="visit-grid">
         <div class="map-wrap reveal">
-          <iframe data-map title="Sparkle Makeover and Beauty Salon on the map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <iframe data-map title="Tanishq Makeover on the map" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
         <div class="visit-card reveal">
           <div>
-            <h3>Sparkle Makeover <span class="t-hi">और ब्यूटी सैलून</span><span class="t-en">and Beauty Salon</span></h3>
+            <h3>Tanishq Makeover <span class="t-hi">और ब्यूटी सैलून</span><span class="t-en">and Beauty Salon</span></h3>
             <p class="addr"><span class="t-hi" data-s="addr-hi"></span><span class="t-en" data-s="addr-en"></span></p>
           </div>
           <ol class="route">
             <li><b>1</b><span><strong class="t-hi">हनुमान चबूतरा, ओराई पहुँचें</strong><strong class="t-en">Reach Hanuman Chabutara, Orai</strong><span class="t-hi">ऑटो/रिक्शा वाले को यही नाम बताएँ।</span><span class="t-en">Tell the auto driver this landmark.</span></span></li>
             <li><b>2</b><span><strong class="t-hi">गोस्वामी मंदिर वाली गली पकड़ें</strong><strong class="t-en">Take the lane towards Goshwami Mandir</strong><span class="t-hi">चबूतरा से Old Bypass Road की तरफ़ से उत्तर-पश्चिम, गोस्वामी मंदिर की दिशा में चलें।</span><span class="t-en">From the Chabutra, walk north-west towards Goshwami Mandir.</span></span></li>
-            <li><b>✦</b><span><strong>Sparkle Makeover</strong><span class="t-hi">लगभग 100 मीटर पर, गोस्वामी मंदिर से पहले। रास्ता न मिले तो कॉल करें — हम लाइव लोकेशन भेज देंगे।</span><span class="t-en">About 100 m in, before Goshwami Mandir. Lost? Call us — we will send a live location.</span></span></li>
+            <li><b>✦</b><span><strong>Tanishq Makeover</strong><span class="t-hi">लगभग 100 मीटर पर, गोस्वामी मंदिर से पहले। रास्ता न मिले तो कॉल करें — हम लाइव लोकेशन भेज देंगे।</span><span class="t-en">About 100 m in, before Goshwami Mandir. Lost? Call us — we will send a live location.</span></span></li>
           </ol>
           <p class="route-note" data-s="route-note" hidden><span class="t-hi" data-s="dir-hi"></span><span class="t-en" data-s="dir-en"></span></p>
           <div class="btn-row">
@@ -339,7 +339,7 @@ function mountChrome() {
     </section>
     <footer class="footer">
       <div class="footer-inner">
-        <a class="foot-logo" href="index.html"><img src="assets/logo-full.jpg?v=20261009e" alt="Sparkle Makeover and Beauty Salon" width="240" height="240" loading="lazy" /></a>
+        <a class="foot-logo" href="index.html"><img src="assets/logo-full.jpg?v=20261129a" alt="Tanishq Makeover" width="240" height="240" loading="lazy" /></a>
         <nav class="foot-links" aria-label="Footer">
           <a href="packages.html"><span class="t-hi">ब्राइडल पैकेज</span><span class="t-en">Bridal packages</span></a>
           <a href="lehenga.html"><span class="t-hi">लहंगा</span><span class="t-en">Lehenga</span></a>
@@ -391,7 +391,7 @@ function paintContact() {
   set("dir-en", (node) => { node.textContent = s.directions_en || s.directions_hi || "" })
   set("route-note", (node) => { node.hidden = !(s.directions_hi || s.directions_en) })
   const coords = pinCoords()
-  const place = encodeURIComponent("Sparkle Makeover and Beauty Salon, Orai")
+  const place = encodeURIComponent("Tanishq Makeover, Orai")
   set("dir", (node) => { node.href = `https://www.google.com/maps/dir/?api=1&destination=${place}&travelmode=driving` })
   const frame = $("[data-map]")
   if (frame && mapSrc !== coords) {
@@ -1078,14 +1078,14 @@ function whatsAppUrl(kind) {
     const service = packageById(state.service)
     const slot = activeSlots().find((item) => item.id === state.slot)
     lines = lang() === "hi"
-      ? ["नमस्ते।", "Sparkle Makeover, ओराई", "", "ब्राइडल पैकेज का अनुरोध", `पैकेज: ${service.name_hi}`, `तिथि: ${date}`, `समय: ${slot.label_hi} (${slot.starts}–${slot.ends})`, `किसके लिए: ${who.hi}`, `नाम: ${name}`, `मोबाइल: ${phone}`]
-      : ["Hello,", "Sparkle Makeover, Orai", "", "Bridal package request", `Package: ${service.name_en}`, `Date: ${date}`, `Time: ${slot.label_en} (${slot.starts}–${slot.ends})`, `For: ${who.en}`, `Name: ${name}`, `Mobile: ${phone}`]
+      ? ["नमस्ते।", "Tanishq Makeover, ओराई", "", "ब्राइडल पैकेज का अनुरोध", `पैकेज: ${service.name_hi}`, `तिथि: ${date}`, `समय: ${slot.label_hi} (${slot.starts}–${slot.ends})`, `किसके लिए: ${who.hi}`, `नाम: ${name}`, `मोबाइल: ${phone}`]
+      : ["Hello,", "Tanishq Makeover, Orai", "", "Bridal package request", `Package: ${service.name_en}`, `Date: ${date}`, `Time: ${slot.label_en} (${slot.starts}–${slot.ends})`, `For: ${who.en}`, `Name: ${name}`, `Mobile: ${phone}`]
     if (service.price_inr != null) lines.push(lang() === "hi" ? `शुल्क: ₹${service.price_inr}` : `Fee: ₹${service.price_inr}`)
   } else {
     const item = lehengaById(state.lehenga)
     lines = lang() === "hi"
-      ? ["नमस्ते।", "Sparkle Makeover, ओराई", "", "लहंगा बुकिंग का अनुरोध", `टैग: ${item.tag_no}${item.title ? ` (${item.title})` : ""}`, `तिथि: ${date}`, `किसके लिए: ${who.hi}`, `नाम: ${name}`, `मोबाइल: ${phone}`]
-      : ["Hello,", "Sparkle Makeover, Orai", "", "Lehenga booking request", `Tag: ${item.tag_no}${item.title ? ` (${item.title})` : ""}`, `Date: ${date}`, `For: ${who.en}`, `Name: ${name}`, `Mobile: ${phone}`]
+      ? ["नमस्ते।", "Tanishq Makeover, ओराई", "", "लहंगा बुकिंग का अनुरोध", `टैग: ${item.tag_no}${item.title ? ` (${item.title})` : ""}`, `तिथि: ${date}`, `किसके लिए: ${who.hi}`, `नाम: ${name}`, `मोबाइल: ${phone}`]
+      : ["Hello,", "Tanishq Makeover, Orai", "", "Lehenga booking request", `Tag: ${item.tag_no}${item.title ? ` (${item.title})` : ""}`, `Date: ${date}`, `For: ${who.en}`, `Name: ${name}`, `Mobile: ${phone}`]
   }
   if (note) lines.push(lang() === "hi" ? `टिप्पणी: ${note}` : `Note: ${note}`)
   lines.push("", lang() === "hi" ? "कृपया पुष्टि करें। तिथि पुष्टि के बाद ही निश्चित होगी।" : "Please confirm. The date is fixed only after your confirmation.")
@@ -1262,7 +1262,7 @@ function applyBookParams() {
 
 function bindChrome() {
   const saved = (() => {
-    try { return localStorage.getItem("sparkle-lang") } catch { return null }
+    try { return localStorage.getItem("tanishq-lang") } catch { return null }
   })()
   mountChrome()
   applyLang(saved === "en" ? "en" : "hi")

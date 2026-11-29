@@ -536,8 +536,8 @@ function shareText(kind, id) {
     if (!item) return ""
     const free = item.status === "available" || item.status === "returned"
     const lines = hi
-      ? ["नमस्ते,", "Sparkle Makeover, ओराई की ओर से आपके लिए लहंगा", "", `टैग: #${item.tag_no}${item.title ? ` · ${item.title}` : ""}`, `स्थिति: ${free ? "उपलब्ध" : "बुक — दूसरी तिथि पूछें"}`, "", "फ़ोटो, वीडियो और खाली तिथियाँ यहाँ देखें:", siteUrl(`lehenga.html?id=${encodeURIComponent(item.id)}`)]
-      : ["Hello,", "A lehenga for you from Sparkle Makeover, Orai", "", `Tag: #${item.tag_no}${item.title ? ` · ${item.title}` : ""}`, `Status: ${free ? "Available" : "Booked — ask for another date"}`, "", "Photos, video and free dates:", siteUrl(`lehenga.html?id=${encodeURIComponent(item.id)}`)]
+      ? ["नमस्ते,", "Tanishq Makeover, ओराई की ओर से आपके लिए लहंगा", "", `टैग: #${item.tag_no}${item.title ? ` · ${item.title}` : ""}`, `स्थिति: ${free ? "उपलब्ध" : "बुक — दूसरी तिथि पूछें"}`, "", "फ़ोटो, वीडियो और खाली तिथियाँ यहाँ देखें:", siteUrl(`lehenga.html?id=${encodeURIComponent(item.id)}`)]
+      : ["Hello,", "A lehenga for you from Tanishq Makeover, Orai", "", `Tag: #${item.tag_no}${item.title ? ` · ${item.title}` : ""}`, `Status: ${free ? "Available" : "Booked — ask for another date"}`, "", "Photos, video and free dates:", siteUrl(`lehenga.html?id=${encodeURIComponent(item.id)}`)]
     if (item.video_url && item.video_url.startsWith("http")) lines.push("", hi ? `वीडियो: ${item.video_url}` : `Video: ${item.video_url}`)
     if (item.photo && item.photo.startsWith("http")) lines.push(hi ? `फ़ोटो: ${item.photo}` : `Photo: ${item.photo}`)
     lines.push("", hi ? "तिथि बुक करनी हो तो इसी चैट में उत्तर दें।" : "Reply in this chat to book a date.")
@@ -547,19 +547,19 @@ function shareText(kind, id) {
     const item = services.find((row) => row.id === id)
     if (!item) return ""
     const lines = hi
-      ? ["नमस्ते,", "Sparkle Makeover, ओराई — ब्राइडल पैकेज", "", `पैकेज: ${item.name_hi}`, item.note_hi || "", `शुल्क: ${item.price_inr != null ? `₹${item.price_inr}` : "परामर्श पर"}`, "", "वीडियो और बुकिंग:", siteUrl(`packages.html?p=${encodeURIComponent(item.id)}`)]
-      : ["Hello,", "Sparkle Makeover, Orai — bridal package", "", `Package: ${item.name_en}`, item.note_en || "", `Fee: ${item.price_inr != null ? `₹${item.price_inr}` : "On consultation"}`, "", "Video and booking:", siteUrl(`packages.html?p=${encodeURIComponent(item.id)}`)]
+      ? ["नमस्ते,", "Tanishq Makeover, ओराई — ब्राइडल पैकेज", "", `पैकेज: ${item.name_hi}`, item.note_hi || "", `शुल्क: ${item.price_inr != null ? `₹${item.price_inr}` : "परामर्श पर"}`, "", "वीडियो और बुकिंग:", siteUrl(`packages.html?p=${encodeURIComponent(item.id)}`)]
+      : ["Hello,", "Tanishq Makeover, Orai — bridal package", "", `Package: ${item.name_en}`, item.note_en || "", `Fee: ${item.price_inr != null ? `₹${item.price_inr}` : "On consultation"}`, "", "Video and booking:", siteUrl(`packages.html?p=${encodeURIComponent(item.id)}`)]
     if (item.ref_video_url) lines.push(hi ? `संदर्भ वीडियो: ${item.ref_video_url}` : `Reference video: ${item.ref_video_url}`)
     return lines.filter((line, index, all) => line || all[index - 1]).join("\n")
   }
   if (kind === "lehenga-all") {
     return (hi
-      ? ["नमस्ते,", "Sparkle Makeover, ओराई का लहंगा संग्रह — फ़ोटो, वीडियो और खाली तिथियाँ:", siteUrl("lehenga.html"), "", "पसंद आए तो टैग नंबर के साथ उत्तर दें।"]
-      : ["Hello,", "The Sparkle Makeover, Orai lehenga collection — photos, video and free dates:", siteUrl("lehenga.html"), "", "Reply with the tag number you like."]).join("\n")
+      ? ["नमस्ते,", "Tanishq Makeover, ओराई का लहंगा संग्रह — फ़ोटो, वीडियो और खाली तिथियाँ:", siteUrl("lehenga.html"), "", "पसंद आए तो टैग नंबर के साथ उत्तर दें।"]
+      : ["Hello,", "The Tanishq Makeover, Orai lehenga collection — photos, video and free dates:", siteUrl("lehenga.html"), "", "Reply with the tag number you like."]).join("\n")
   }
   return (hi
-    ? ["नमस्ते,", "Sparkle Makeover, ओराई के ब्राइडल पैकेज — वीडियो और शुल्क के साथ:", siteUrl("packages.html"), "", "पसंद का पैकेज बताएँ, हम तिथि पक्की कर देंगे।"]
-    : ["Hello,", "Sparkle Makeover, Orai bridal packages — with videos and fees:", siteUrl("packages.html"), "", "Tell us the package you like and we will fix the date."]).join("\n")
+    ? ["नमस्ते,", "Tanishq Makeover, ओराई के ब्राइडल पैकेज — वीडियो और शुल्क के साथ:", siteUrl("packages.html"), "", "पसंद का पैकेज बताएँ, हम तिथि पक्की कर देंगे।"]
+    : ["Hello,", "Tanishq Makeover, Orai bridal packages — with videos and fees:", siteUrl("packages.html"), "", "Tell us the package you like and we will fix the date."]).join("\n")
 }
 
 function lehMediaTag(item) {
@@ -921,7 +921,7 @@ async function onClick(event) {
       if (!text) return
       if (act === "share-copy") {
         if (navigator.share) {
-          try { await navigator.share({ title: "Sparkle Makeover", text }); return } catch (error) { if (error?.name === "AbortError") return }
+          try { await navigator.share({ title: "Tanishq Makeover", text }); return } catch (error) { if (error?.name === "AbortError") return }
         }
         try { await navigator.clipboard.writeText(text) } catch {
           const area = document.createElement("textarea")

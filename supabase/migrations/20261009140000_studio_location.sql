@@ -16,7 +16,7 @@ update public.studio_settings set
 where id = 1;
 
 update public.studio_settings set
-  directions_hi = 'हनुमान चबूतरा से गोस्वामी मंदिर की ओर जाने वाली गली में लगभग 100 मीटर आएँ — Sparkle Makeover मंदिर से पहले है। रास्ता न मिले तो कॉल या WhatsApp करें, हम लाइव लोकेशन भेज देंगे।',
-  directions_en = 'From Hanuman Chabutra take the lane towards Goshwami Mandir for about 100 m — Sparkle Makeover comes before the temple. If you cannot find it, call or WhatsApp and we will send a live location.',
+  directions_hi = 'हनुमान चबूतरा से गोस्वामी मंदिर की ओर जाने वाली गली में लगभग 100 मीटर आएँ — Tanishq Makeover मंदिर से पहले है। रास्ता न मिले तो कॉल या WhatsApp करें, हम लाइव लोकेशन भेज देंगे।',
+  directions_en = 'From Hanuman Chabutra take the lane towards Goshwami Mandir for about 100 m — Tanishq Makeover comes before the temple. If you cannot find it, call or WhatsApp and we will send a live location.',
   updated_at = now()
 where id = 1;

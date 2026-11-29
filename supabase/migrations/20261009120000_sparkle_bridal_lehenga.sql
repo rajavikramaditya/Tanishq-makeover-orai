@@ -1,4 +1,4 @@
--- Sparkle Makeover and Beauty Salon, Orai: bridal packages + lehenga wardrobe only.
+-- Tanishq Makeover, Orai: bridal packages + lehenga wardrobe only.
 -- Rebrands studio_settings, hides salon catalogue, adds lehenga video + requests + public calendar.
 
 alter table public.lehengas
