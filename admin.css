@@ -3,14 +3,14 @@
   --ink: #3c1624;
   --muted: rgba(60, 22, 36, 0.68);
   --gold: #c99634;
-  --gold-deep: #9a2b4a;
+  --gold-deep: #6e1c34;
   --line: rgba(176, 122, 36, 0.32);
   --card: rgba(255, 255, 255, 0.9);
   --shadow: 0 16px 36px -18px rgba(122, 32, 56, 0.32);
   --sans: "Mukta", "Noto Sans Devanagari", sans-serif;
   --serif: "Playfair Display", "Noto Serif Devanagari", serif;
   --gold-grad: linear-gradient(135deg, #fff6d2 0%, #f3c56a 40%, #d19932 72%, #ffe6a6 100%);
-  --wine-grad: linear-gradient(160deg, #b14364, #862843 56%, #5c1830);
+  --wine-grad: linear-gradient(160deg, #7c2440, #4e1528 58%, #2a0c16);
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -25,7 +25,7 @@ body {
     radial-gradient(700px 360px at -10% 10%, rgba(244, 222, 162, 0.3), transparent 55%),
     var(--bg);
 }
-.gate { background: radial-gradient(110% 70% at 78% 12%, rgba(236, 98, 136, 0.48), transparent 58%), linear-gradient(165deg, #9a3354, #4a1528); }
+.gate { background: radial-gradient(80% 50% at 80% 0%, rgba(92, 24, 42, 0.45), transparent 58%), linear-gradient(180deg, #2a0c16, #0c0408); }
 .gate-card { background: rgba(255, 250, 246, 0.95); }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
