@@ -1,26 +1,25 @@
 :root {
-  --ivory: #fffaf6;
-  --pearl: #fdf3ef;
-  --blush: #f7e6e3;
-  --blush-2: #efd3d2;
-  --wine: #6d1f37;
-  --wine-2: #4f1427;
-  --wine-3: #2c0914;
-  --gold: #c9a14e;
-  --gold-hi: #f4dea2;
-  --gold-lo: #9b7027;
-  --ink: #34151f;
-  --muted: rgba(52, 21, 31, 0.7);
-  --soft: rgba(255, 244, 236, 0.78);
-  --line: rgba(155, 112, 39, 0.26);
-  --gold-grad: linear-gradient(135deg, #f8e7b2 0%, #dcb35a 42%, #b4842f 70%, #e8c97a 100%);
-  --wine-grad: linear-gradient(160deg, #812744, #5a1730 60%, #3f0f20);
+  --ivory: #fff8f4;
+  --pearl: #fff1ea;
+  --blush: #ffe0da;
+  --blush-2: #f7ccc6;
+  --wine: #9a2b4a;
+  --wine-2: #742038;
+  --wine-3: #4c1529;
+  --gold: #e2b15a;
+  --gold-hi: #ffe7ad;
+  --gold-lo: #8d6214;
+  --ink: #3c1624;
+  --muted: rgba(60, 22, 36, 0.72);
+  --soft: rgba(255, 246, 238, 0.88);
+  --line: rgba(176, 122, 36, 0.32);
+  --gold-grad: linear-gradient(135deg, #fff6d2 0%, #f3c56a 40%, #d19932 72%, #ffe6a6 100%);
+  --wine-grad: linear-gradient(160deg, #b14364, #862843 56%, #5c1830);
   --velvet:
-    radial-gradient(60% 45% at 50% 0%, rgba(255, 214, 170, 0.22), transparent 70%),
-    radial-gradient(110% 70% at 85% 20%, rgba(176, 58, 92, 0.5), transparent 60%),
-    radial-gradient(80% 60% at 0% 100%, rgba(120, 28, 56, 0.65), transparent 60%),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0, rgba(0, 0, 0, 0.16) 46px, rgba(255, 255, 255, 0.035) 92px),
-    linear-gradient(165deg, #5e1734 0%, #3d0e1f 55%, #2a0813 100%);
+    radial-gradient(72% 50% at 50% -8%, rgba(255, 214, 176, 0.46), transparent 58%),
+    radial-gradient(78% 56% at 100% 6%, rgba(236, 98, 136, 0.5), transparent 54%),
+    radial-gradient(70% 52% at 0% 100%, rgba(206, 72, 112, 0.42), transparent 58%),
+    linear-gradient(168deg, #9a3354 0%, #72243e 48%, #4a1528 100%);
   --jaali: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23b4842f' stroke-width='0.8' opacity='0.5'%3E%3Cpath d='M28 2 54 28 28 54 2 28z'/%3E%3Ccircle cx='28' cy='28' r='6'/%3E%3C/g%3E%3Cpath d='M28 23c.5 3 1.6 4.1 4.6 4.6-3 .5-4.1 1.6-4.6 4.6-.5-3-1.6-4.1-4.6-4.6 3-.5 4.1-1.6 4.6-4.6z' fill='%23c9a14e' opacity='0.6'/%3E%3C/svg%3E");
   --shadow-sm: 0 6px 18px rgba(79, 20, 39, 0.1);
   --shadow: 0 22px 50px -18px rgba(79, 20, 39, 0.35);
@@ -43,9 +42,9 @@ body {
   line-height: 1.6;
   color: var(--ink);
   background:
-    radial-gradient(900px 600px at 110% 30%, rgba(239, 200, 200, 0.55), transparent 60%),
-    radial-gradient(900px 600px at -20% 70%, rgba(244, 222, 162, 0.35), transparent 60%),
-    linear-gradient(180deg, #fffaf6, #fbefe9 50%, #fffaf6);
+    radial-gradient(900px 600px at 110% 30%, rgba(255, 186, 186, 0.55), transparent 60%),
+    radial-gradient(900px 600px at -20% 70%, rgba(255, 220, 150, 0.42), transparent 60%),
+    linear-gradient(180deg, #fff8f4, #ffe8e2 50%, #fff6f1);
   background-attachment: fixed;
   overflow-x: hidden;
 }
@@ -315,7 +314,7 @@ main, .site-end { position: relative; z-index: 1; }
   content: "";
   position: absolute;
   inset: 0;
-  background: conic-gradient(from 210deg at 50% 40%, #9b7027, #f8e7b2, #c9a14e, #fff2c9, #a8792c, #e8c97a, #9b7027);
+  background: conic-gradient(from 210deg at 50% 40%, #c4922e, #fff3c8, #e8bc62, #fff8dc, #d4a03c, #ffe7a4, #c4922e);
   -webkit-mask: var(--ogee) center / 100% 100% no-repeat;
   mask: var(--ogee) center / 100% 100% no-repeat;
 }
@@ -456,7 +455,7 @@ main, .site-end { position: relative; z-index: 1; }
 @keyframes bob { 50% { translate: 0 -10px; } }
 
 /* ---------- gold ribbon ---------- */
-.marquee { position: relative; z-index: 1; overflow: hidden; padding: 14px 0; background: var(--wine-3); color: var(--gold-hi); border-bottom: 1px solid rgba(201, 161, 78, 0.35); }
+.marquee { position: relative; z-index: 1; overflow: hidden; padding: 14px 0; background: var(--wine-3); color: var(--gold-hi); border-bottom: 1px solid rgba(226, 177, 90, 0.45); }
 .marquee-track { display: flex; width: max-content; animation: slide 36s linear infinite; }
 .marquee p { padding-right: 32px; font-family: var(--display); font-style: italic; font-size: 1.05rem; letter-spacing: 0.06em; white-space: nowrap; }
 @keyframes slide { to { transform: translateX(-50%); } }
@@ -480,8 +479,8 @@ main, .site-end { position: relative; z-index: 1; }
 .glass {
   position: relative;
   border-radius: var(--radius);
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.92), rgba(253, 243, 239, 0.78));
-  box-shadow: var(--shadow), inset 0 0 0 1px rgba(201, 161, 78, 0.3), inset 0 1px 0 #fff;
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.94), rgba(255, 236, 230, 0.84));
+  box-shadow: var(--shadow), inset 0 0 0 1px rgba(226, 177, 90, 0.38), inset 0 1px 0 #fff;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -791,7 +790,7 @@ button.day:not(:disabled):hover, a.day[href]:hover { transform: translateY(-2px)
   gap: 4px;
   padding: 6px;
   border-radius: 24px;
-  background: rgba(44, 9, 20, 0.9);
+  background: rgba(74, 21, 40, 0.92);
   box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.6), inset 0 0 0 1px rgba(244, 222, 162, 0.3);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
@@ -850,7 +849,7 @@ button.day:not(:disabled):hover, a.day[href]:hover { transform: translateY(-2px)
 }
 
 /* ---------- stats band ---------- */
-.stats-band { position: relative; z-index: 1; padding: 34px var(--pad); background: linear-gradient(180deg, #fbefe6, #f6e1d9); border-bottom: 1px solid var(--line); }
+.stats-band { position: relative; z-index: 1; padding: 34px var(--pad); background: linear-gradient(180deg, #fff3ec, #ffd9d2); border-bottom: 1px solid var(--line); }
 .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; max-width: 1100px; margin: 0 auto; }
 .stat { position: relative; display: grid; justify-items: center; gap: 2px; padding: 18px 8px; text-align: center; }
 .stat b { font-family: var(--display); font-size: clamp(2rem, 8vw, 3rem); font-weight: 700; line-height: 1; background: linear-gradient(180deg, #8a2742, #4f1427); -webkit-background-clip: text; background-clip: text; color: transparent; }

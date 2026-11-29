@@ -1,16 +1,16 @@
 :root {
-  --bg: #fffaf6;
-  --ink: #34151f;
-  --muted: rgba(52, 21, 31, 0.68);
-  --gold: #b4842f;
-  --gold-deep: #6d1f37;
-  --line: rgba(155, 112, 39, 0.28);
-  --card: rgba(255, 255, 255, 0.88);
-  --shadow: 0 16px 36px -18px rgba(79, 20, 39, 0.35);
+  --bg: #fff8f4;
+  --ink: #3c1624;
+  --muted: rgba(60, 22, 36, 0.68);
+  --gold: #c99634;
+  --gold-deep: #9a2b4a;
+  --line: rgba(176, 122, 36, 0.32);
+  --card: rgba(255, 255, 255, 0.9);
+  --shadow: 0 16px 36px -18px rgba(122, 32, 56, 0.32);
   --sans: "Mukta", "Noto Sans Devanagari", sans-serif;
   --serif: "Playfair Display", "Noto Serif Devanagari", serif;
-  --gold-grad: linear-gradient(135deg, #f8e7b2 0%, #dcb35a 42%, #b4842f 70%, #e8c97a 100%);
-  --wine-grad: linear-gradient(160deg, #812744, #5a1730 60%, #3f0f20);
+  --gold-grad: linear-gradient(135deg, #fff6d2 0%, #f3c56a 40%, #d19932 72%, #ffe6a6 100%);
+  --wine-grad: linear-gradient(160deg, #b14364, #862843 56%, #5c1830);
   color-scheme: light;
 }
 * { box-sizing: border-box; }
@@ -25,7 +25,7 @@ body {
     radial-gradient(700px 360px at -10% 10%, rgba(244, 222, 162, 0.3), transparent 55%),
     var(--bg);
 }
-.gate { background: radial-gradient(110% 70% at 78% 12%, rgba(176, 58, 92, 0.55), transparent 60%), linear-gradient(165deg, #561530, #2a0813); }
+.gate { background: radial-gradient(110% 70% at 78% 12%, rgba(236, 98, 136, 0.48), transparent 58%), linear-gradient(165deg, #9a3354, #4a1528); }
 .gate-card { background: rgba(255, 250, 246, 0.95); }
 button, input, select, textarea { font: inherit; color: inherit; }
 button { cursor: pointer; }
